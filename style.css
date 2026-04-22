@@ -1,0 +1,419 @@
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    line-height: 1.8;
+    color: #000000;
+    background-color: #ffffff;
+}
+
+/* Navigasi */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 10%;
+    background: rgb(122, 143, 160);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #4098fc;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #007bff;
+}
+
+/* Hero Section */
+.hero {
+    height: 60vh;
+    background: linear-gradient(rgba(31, 19, 19, 0.6), rgba(0,0,0,0.6)), 
+                url(download\ \(3\).jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 30px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.foto-tengah {
+    display: block;   /* Mengubah gambar menjadi blok */
+    margin-left: center;
+    margin-right: center;
+    width: 240;      /* Sesuaikan ukuran lebar foto */
+}
+
+/* Services/Produk */
+.services {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* Tambahan Styling */
+.btn-outline {
+    background: transparent !important;
+    border: 2px solid #fff;
+    margin-left: 10px;
+}
+
+/* About Section */
+.about {
+    padding: 80px 10%;
+    background: #fff;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+
+.container {
+    display: flex;
+    flex-direction: row-reverse;
+    flex-wrap: wrap-reverse;
+
+}
+
+.container div{
+    background-color: lightblue;
+    border: 2px solid rgb(51, 194, 238);
+    margin: 10px;
+    padding: 10px;
+    flex: 1 1 20px;
+
+}
+.satu {
+    order: 1;
+}
+
+
+
+/* Styling Keranjang */
+.cart-section {
+    padding: 40px 5%;
+    min-height: 70vh;
+}
+
+.cart-wrapper {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cart-table {
+    flex: 2;
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.cart-table th, .cart-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-table th {
+    background-color: #a729ac;
+    color: white;
+}
+
+.product-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.cart-summary {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    height: fit-content;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.btn-checkout {
+    width: 100%;
+    padding: 12px;
+    background-color: #27ae60;
+    color: white;
+    text-align: center;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.btn-back {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: #cf4610;
+    font-size: 0.9rem;
+}
+
+
+ .container {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .kartu-buku {
+            border: 1px solid #990d0d;
+            padding: 20px;
+            width: 220px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            position: relative;
+            transition: transform 0.3s ease;
+        }
+
+        .kartu-buku:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Label Diskon Melayang */
+        .badge-diskon {
+            background-color: #ec2738;
+            color: rgb(241, 10, 10);
+            padding: 5px 12px;
+            font-size: 14px;
+            font-weight: bold;
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            border-radius: 8px;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .sampul-buku {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin-bottom: 15px;
+        }
+
+        .judul { margin: 10px 0 5px; font-size: 1.1em; }
+        .penulis { color: #777; font-size: 0.9em; margin-bottom: 15px; }
+
+
+        .harga-asli {
+            color: #a4b0be;
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 5px;
+        }
+
+        .harga-final {
+            color: #2ed573;
+            font-size: 20px;
+            font-weight: bold;
+            display: block;
+        }
+
+        .btn-beli {
+            background-color: #1e90ff;
+            color: white;
+            border: none;
+            padding: 12px;
+            width: 100%;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+
+        /* Judul Seksi */
+        h2 {
+            color: #2b85d8; /* Warna Magenta sesuai gambar */
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+
+
+        /* KUNCI UTAMA: Pindahkan container ke luar agar berdiri sendiri */
+        .container {
+         width: 100%;       /* Pastikan lebar 100% */
+         max-width: 100%;    /* Ubah dari 2000px ke 100% agar benar-benar penuh */
+         margin: 0; 
+         padding: 20px 2%;   /* Sesuaikan padding agar tidak terlalu mepet ke pinggir layar */
+         box-sizing: border-box;
+            }
+
+        /* Pastikan Row menggunakan Flexbox agar bisa melebar otomatis */
+        .row {
+         display: flex;
+        flex-wrap: wrap;
+         width: 100%;
+         gap: 20px; /* Jarak antar kolom */
+        }
+
+        /* Atur porsi kolom (Kiri dan Kanan) */
+        .col-kiri, .col-kanan {
+        flex: 1; /* Ini akan membagi ruangan sama besar (50-50) */
+        min-width: 300px; /* Supaya saat layar kecil tidak terlalu gepeng */
+        }
+
+
+        /* Informasi Toko */
+        .info-group {
+            margin-bottom: 15px;
+        }
+
+        .info-text {
+            margin: 0;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        /* Lokasi Peta */
+        .lokasi-section {
+            margin-top: 30px;
+        }
+
+        .map-placeholder {
+            width: 100%;
+            height: 250px;
+            background-color: #f0f0f0;
+            border: 1px dashed #ccc;
+            border-radius: 8px;
+            overflow: hidden;
+            position: relative;
+        }
+
+
+        /* Formulir */
+        .form-group {
+            margin-bottom: 17px;
+            
+        }
+
+        label {
+            display: block;
+            font-size: 14px;
+            margin-bottom: 10px;
+            color: #666;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box; /* Agar padding tidak merusak lebar */
+        }
+
+        textarea {
+            height: 150px;
+            resize: vertical;
+        }
+
+
+        /* Tombol */
+        .btn-submit {
+            width: 100%;
+            background-color: #d81b60;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .btn-submit:hover {
+            background-color: #ad1457;
+        }
+
+        /* Responsif untuk HP */
+        @media (max-width: 768px) {
+            .row {
+                flex-direction: column;
+            }
+        }
